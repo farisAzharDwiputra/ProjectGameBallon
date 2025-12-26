@@ -1,0 +1,30 @@
+# Folder hasil generate otomatis yang ukurannya sangat besar
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Vv]isual[Ss]tudio/
+
+# File buatan editor
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+
+# File project yang bisa di-generate ulang
+*.csproj
+*.unitypackage
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.polyxl
+*.apk
+*.unityexp
+
+# OS Metadata
+.DS_Store
+Thumbs.db
